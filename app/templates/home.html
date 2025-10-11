@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #0c4b33; }
+        .info { 
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .badge {
+            display: inline-block;
+            padding: 5px 10px;
+            margin: 5px;
+            background: #4caf50;
+            color: white;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 {{ message }}</h1>
+        <div class="info">
+            <p><strong>Page visits (Redis cached):</strong> {{ visits }}</p>
+        </div>
+        <h2>Services Running:</h2>
+        <div>
+            <span class="badge">✓ Django</span>
+            <span class="badge">✓ PostgreSQL</span>
+            <span class="badge">✓ Redis</span>
+            <span class="badge">✓ Nginx</span>
+        </div>
+    </div>
+</body>
+</html>
